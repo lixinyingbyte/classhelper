@@ -1,0 +1,10 @@
+# 文本文件统一换行处理；Windows 批处理与 PowerShell 脚本检出时保持 CRLF
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# 二进制资源不做换行转换
+*.png binary
+*.ico binary
+*.xlsx binary

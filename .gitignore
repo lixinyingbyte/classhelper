@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# PyInstaller 产物
+build/
+dist/
+*.spec.bak
+
+# 本地虚拟环境与冒烟临时目录
+.venv/
+venv/
+.smoke-data/
+
+# 本地工作记录、日志与快捷方式
+.workbuddy/
+*.log
+*.lnk
